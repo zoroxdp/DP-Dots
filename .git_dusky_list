@@ -17,6 +17,7 @@
 .config/hypr/hyprlock_themes/
 .config/hypr/shaders/
 .config/hypr/source/
+.config/hypr/edit_here/
 .config/hypr/hypridle.conf
 .config/hypr/hyprland.lua
 .config/hypr/hyprland.conf
