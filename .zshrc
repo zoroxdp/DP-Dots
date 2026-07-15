@@ -76,6 +76,9 @@ fi
 # [4] KEYBINDINGS & SHELL OPTIONS
 # -----------------------------------------------------------------------------
 # --- General Options ---
+
+bindkey '^F' autosuggest-accept
+
 setopt INTERACTIVE_COMMENTS # Allow comments (#) in an interactive shell.
 setopt GLOB_DOTS            # Include dotfiles (e.g., .config) in globbing results.
 setopt NO_CASE_GLOB         # Perform case-insensitive globbing.
