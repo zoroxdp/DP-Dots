@@ -1,0 +1,43 @@
+[
+  {
+    "plugin_id": "herdr.push",
+    "name": "Herdr Push",
+    "version": "0.2.0",
+    "min_herdr_version": "0.7.0",
+    "description": "Push agent status to a remote dashboard for mobile monitoring and one-tap approval",
+    "manifest_path": "/home/dp/.config/herdr/plugins/github/herdr.push-daeaa1550340/herdr-plugin.toml",
+    "plugin_root": "/home/dp/.config/herdr/plugins/github/herdr.push-daeaa1550340",
+    "enabled": true,
+    "platforms": [
+      "macos",
+      "linux"
+    ],
+    "actions": [
+      {
+        "id": "test",
+        "title": "Test push to relay",
+        "command": [
+          "sh",
+          "test.sh"
+        ]
+      }
+    ],
+    "events": [
+      {
+        "on": "pane.agent_status_changed",
+        "command": [
+          "sh",
+          "on_event.sh"
+        ]
+      }
+    ],
+    "source": {
+      "kind": "github",
+      "owner": "dcolinmorgan",
+      "repo": "herdr-push",
+      "resolved_commit": "55975190e3ca2e7bef53157a8119000b9d70ea32",
+      "managed_path": "/home/dp/.config/herdr/plugins/github/herdr.push-daeaa1550340",
+      "installed_unix_ms": 1783538590154
+    }
+  }
+]

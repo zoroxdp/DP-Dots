@@ -153,6 +153,33 @@ else
     alias la='ls -A'
 fi
 
+
+alias pn="pnpm"
+alias pnx="pnpx"
+alias lg="lazygit"
+alias ld="lazydocker"
+alias f="fzf --preview='bat --color=always {}' --bind ctrl-p:preview-page-up,ctrl-n:preview-page-down"
+alias fn='nvim "$(f)"'
+alias n="nvim"
+alias t="tmux"
+alias ta='tmux attach -t'
+alias hh='herdr'
+alias ss='spf'
+alias op='opencode'
+
+# Set-up FZF key bindings (CTRL R for fuzzy history finder)
+source <(fzf --zsh)
+export FZF_DEFAULT_COMMAND="fd --hidden --strip-cwd-prefix --follow --exclude .git"
+export FZF_CTRL_T_COMMAND="$FZF_DEFAULT_COMMAND"
+export FZF_ALT_C_COMMAND="fd --hidden --strip-cwd-prefix --type d --follow --exclude .git"
+_fzf_compgen_path() {
+  fd --hidden --exclude ".git" . "$1"
+}
+_fzf_compgen_dir() {
+  fd --type=d --hidden --exclude ".git" . "$1"
+}
+
+
 # General
 
 # Yazi Wrapper (Changes directory upon exiting Yazi)
@@ -292,3 +319,35 @@ unset __conda_setup
 
 
 . "$HOME/.local/bin/env"
+
+# >>> grok installer >>>
+export PATH="$HOME/.grok/bin:$PATH"
+fpath=(~/.grok/completions/zsh $fpath)
+autoload -Uz compinit && compinit -C
+# <<< grok installer <<<
+
+
+spf() {
+    os=$(uname -s)
+
+    # Linux
+    if [[ "$os" == "Linux" ]]; then
+        export SPF_LAST_DIR="${XDG_STATE_HOME:-$HOME/.local/state}/superfile/lastdir"
+    fi
+
+    # macOS
+    if [[ "$os" == "Darwin" ]]; then
+        export SPF_LAST_DIR="$HOME/Library/Application Support/superfile/lastdir"
+    fi
+
+    command spf "$@"
+
+    [ ! -f "$SPF_LAST_DIR" ] || {
+        . "$SPF_LAST_DIR"
+        rm -f -- "$SPF_LAST_DIR" > /dev/null
+    }
+}
+
+
+alias dots='git --git-dir=$HOME/dusky --work-tree=$HOME'
+

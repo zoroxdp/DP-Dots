@@ -1,0 +1,140 @@
+/* Matugen Obsidian Dynamic Colors Snippet
+ * Place output in: <vault>/.obsidian/snippets/matugen.css
+ * Then enable it in: Settings → Appearance → CSS Snippets
+ */
+
+.theme-dark, .theme-light {
+
+    /* ── Material You RGB helpers ──────────────────────────── */
+    --mat-bg-rgb:             15, 20, 22;
+    --mat-surface-rgb:        15, 20, 22;
+    --mat-on-surface-rgb:     222, 227, 230;
+    --mat-primary-rgb:        134, 209, 234;
+    --mat-on-primary-rgb:     0, 54, 66;
+
+    /* ── Core Backgrounds ──────────────────────────────────── */
+    --background-primary:           #0f1416;
+    --background-primary-alt:       #0f1416;
+    --background-secondary:         #171c1f;
+    --background-secondary-alt:     #1b2023;
+
+    /* ── Titlebar ──────────────────────────────────────────── */
+    --titlebar-background:          #0f1416;
+    --titlebar-background-focused:  #171c1f;
+    --titlebar-text-color:          #dee3e6;
+
+    /* ── Borders & Dividers ────────────────────────────────── */
+    --background-modifier-border:         #40484b;
+    --background-modifier-border-focus:   #899296;
+    --background-modifier-border-hover:   #899296;
+
+    /* ── Text Colors ───────────────────────────────────────── */
+    --text-normal:      #dee3e6;
+    --text-muted:       #bfc8cc;
+    --text-faint:       #899296;
+    --text-on-accent:   #003642;
+    --text-selection:   rgba(134, 209, 234, 0.25);
+
+    /* ── Accent & Interactive ──────────────────────────────── */
+    --interactive-accent:           #86d1ea;
+    --interactive-accent-hover:     #004e5f;
+    --interactive-accent-rgb:       134, 209, 234;
+    --text-accent:                  #86d1ea;
+    --text-accent-hover:            #004e5f;
+
+    /* ── Hover & Active Modifiers ──────────────────────────── */
+    --background-modifier-hover:          rgba(var(--mat-on-surface-rgb), 0.06);
+    --background-modifier-active-hover:   rgba(var(--mat-primary-rgb), 0.15);
+    --background-modifier-success:        #414465;
+    --background-modifier-error:          #93000a;
+    --background-modifier-error-hover:    #ffb4ab;
+
+    /* ── Obsidian Color Scale (--color-base-XX) ────────────── */
+    --color-base-00:    #0f1416;
+    --color-base-05:    #0f1416;
+    --color-base-10:    #0a0f11;
+    --color-base-20:    #171c1f;
+    --color-base-25:    #1b2023;
+    --color-base-30:    #252b2d;
+    --color-base-35:    #303638;
+    --color-base-40:    #40484b;
+    --color-base-50:    #899296;
+    --color-base-60:    #bfc8cc;
+    --color-base-70:    #dee3e6;
+    --color-base-100:   #dee3e6;
+
+    /* ── Semantic Colors ───────────────────────────────────── */
+    --color-red:        #ffb4ab;
+    --color-orange:     #c1c4eb;
+    --color-yellow:     #b3cad4;
+    --color-green:      #414465;
+    --color-cyan:       #344a52;
+    --color-blue:       #86d1ea;
+    --color-purple:     #b3cad4;
+    --color-pink:       #c1c4eb;
+
+    /* ── Headings ──────────────────────────────────────────── */
+    --h1-color:     #86d1ea;
+    --h2-color:     #86d1ea;
+    --h3-color:     #b3cad4;
+    --h4-color:     #c1c4eb;
+    --h5-color:     #bfc8cc;
+    --h6-color:     #899296;
+
+    /* ── Links ─────────────────────────────────────────────── */
+    --link-color:           #86d1ea;
+    --link-color-hover:     #b3ebff;
+    --link-external-color:  #c1c4eb;
+    --link-unresolved-color: #899296;
+
+    /* ── Tags ──────────────────────────────────────────────── */
+    --tag-color:            #b3ebff;
+    --tag-background:       #004e5f;
+    --tag-border-color:     #86d1ea;
+    --tag-color-hover:      #003642;
+    --tag-background-hover: #86d1ea;
+
+    /* ── Checkboxes ────────────────────────────────────────── */
+    --checkbox-color:           #86d1ea;
+    --checkbox-color-hover:     #004e5f;
+    --checkbox-border-color:    #899296;
+    --checkbox-marker-color:    #003642;
+
+    /* ── Code Blocks ───────────────────────────────────────── */
+    --code-background:  #171c1f;
+    --code-normal:      #dee3e6;
+    --code-comment:     #899296;
+    --code-function:    #86d1ea;
+    --code-important:   #ffb4ab;
+    --code-keyword:     #b3cad4;
+    --code-operator:    #c1c4eb;
+    --code-property:    #bfc8cc;
+    --code-punctuation: #40484b;
+    --code-string:      #c1c4eb;
+    --code-tag:         #ffb4ab;
+    --code-value:       #b3cad4;
+
+    /* ── Scrollbar ─────────────────────────────────────────── */
+    --scrollbar-thumb-bg:           rgba(var(--mat-on-surface-rgb), 0.12);
+    --scrollbar-active-thumb-bg:    rgba(var(--mat-on-surface-rgb), 0.25);
+    --scrollbar-bg:                 transparent;
+
+    /* ── Inputs ────────────────────────────────────────────── */
+    --input-shadow: none;
+    --input-shadow-hover: 0 0 0 2px #899296;
+
+    /* ── Graph View ────────────────────────────────────────── */
+    --graph-node:           #86d1ea;
+    --graph-node-unresolved: #899296;
+    --graph-node-focused:   #b3ebff;
+    --graph-node-tag:       #b3cad4;
+    --graph-node-attachment: #c1c4eb;
+    --graph-line:           #40484b;
+    --graph-background:     #0f1416;
+
+}
+
+/* ── Active line highlight ─────────────────────────────────── */
+.cm-active {
+    background-color: rgba(var(--mat-on-surface-rgb), 0.03) !important;
+}
